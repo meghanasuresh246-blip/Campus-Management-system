@@ -1,0 +1,24 @@
+Benchmark results (make bench). Median of 5 runs per figure; gcc -O2; 2-core Linux cloud container; CPU time via clock().
+Columns: microseconds per operation unless the name ends in _ms.
+
+== Run 1
+n,student_hash_us,student_hash_worst_us,student_array_scan_us,book_hash_us,book_list_scan_us,book_title_scan_ms,sort_students_ms,sort_books_ms
+1000,0.0018,0.76,0.16,0.0016,0.73,0.029,0.13,0.13
+10000,0.0022,8.58,2.10,0.0038,9.58,0.366,2.17,2.75
+100000,0.0197,363.09,180.73,0.2075,481.58,3.270,25.38,84.26
+
+complaints,insert_us_avg
+1000,0.87
+5000,8.84
+20000,60.08
+
+== Run 2
+n,student_hash_us,student_hash_worst_us,student_array_scan_us,book_hash_us,book_list_scan_us,book_title_scan_ms,sort_students_ms,sort_books_ms
+1000,0.0017,0.70,0.16,0.0016,0.74,0.030,0.12,0.13
+10000,0.0017,7.21,1.77,0.0025,7.80,0.303,1.81,2.27
+100000,0.0206,379.53,184.19,0.2210,518.14,3.286,26.81,81.10
+
+complaints,insert_us_avg
+1000,0.86
+5000,8.81
+20000,50.94

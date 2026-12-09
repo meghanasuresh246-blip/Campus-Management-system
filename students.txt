@@ -1,0 +1,3 @@
+101|Asha Rao|CSE|8.70
+102|Ravi Kumar|ECE|7.90
+103|Meena Iyer|CSE|9.10

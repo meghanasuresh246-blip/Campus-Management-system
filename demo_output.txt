@@ -1,0 +1,672 @@
+CampusAssist demo transcript (typed input is echoed after each prompt)
+
+########## 1. Student information (administrator): register, search, update, sorted lists, remove, 10-digit roll number ##########
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 1
+Admin password: admin123
+
+=== ADMINISTRATOR ===
+1.Students 2.Library 3.Complaints 4.Reports 0.Logout
+Choice: 1
+
+-- Students --
+1.Search by ID 2.List by name 3.List by department 4.List by CGPA
+5.Register 6.Update 7.Remove 0.Back
+Choice: 5
+Student ID: 104
+Name: Kiran Das
+Department: ME
+CGPA (0-10): 8.2
+Registered.
+
+-- Students --
+1.Search by ID 2.List by name 3.List by department 4.List by CGPA
+5.Register 6.Update 7.Remove 0.Back
+Choice: 1
+Student ID: 104
+104         Kiran Das                ME           8.20
+
+-- Students --
+1.Search by ID 2.List by name 3.List by department 4.List by CGPA
+5.Register 6.Update 7.Remove 0.Back
+Choice: 6
+Student ID: 104
+Name: Kiran Das
+Department: ME
+CGPA (0-10): 8.4
+Updated.
+
+-- Students --
+1.Search by ID 2.List by name 3.List by department 4.List by CGPA
+5.Register 6.Update 7.Remove 0.Back
+Choice: 5
+Student ID: 2102508354
+Name: Demo Student
+Department: CSE
+CGPA (0-10): 7.5
+Registered.
+
+-- Students --
+1.Search by ID 2.List by name 3.List by department 4.List by CGPA
+5.Register 6.Update 7.Remove 0.Back
+Choice: 2
+ID          Name                     Department   CGPA
+101         Asha Rao                 CSE          8.70
+2102508354  Demo Student             CSE          7.50
+104         Kiran Das                ME           8.40
+103         Meena Iyer               CSE          9.10
+102         Ravi Kumar               ECE          7.90
+Total: 5
+
+-- Students --
+1.Search by ID 2.List by name 3.List by department 4.List by CGPA
+5.Register 6.Update 7.Remove 0.Back
+Choice: 3
+ID          Name                     Department   CGPA
+101         Asha Rao                 CSE          8.70
+2102508354  Demo Student             CSE          7.50
+103         Meena Iyer               CSE          9.10
+102         Ravi Kumar               ECE          7.90
+104         Kiran Das                ME           8.40
+Total: 5
+
+-- Students --
+1.Search by ID 2.List by name 3.List by department 4.List by CGPA
+5.Register 6.Update 7.Remove 0.Back
+Choice: 4
+ID          Name                     Department   CGPA
+103         Meena Iyer               CSE          9.10
+101         Asha Rao                 CSE          8.70
+104         Kiran Das                ME           8.40
+102         Ravi Kumar               ECE          7.90
+2102508354  Demo Student             CSE          7.50
+Total: 5
+
+-- Students --
+1.Search by ID 2.List by name 3.List by department 4.List by CGPA
+5.Register 6.Update 7.Remove 0.Back
+Choice: 7
+Student ID: 104
+Removed.
+
+-- Students --
+1.Search by ID 2.List by name 3.List by department 4.List by CGPA
+5.Register 6.Update 7.Remove 0.Back
+Choice: 0
+
+=== ADMINISTRATOR ===
+1.Students 2.Library 3.Complaints 4.Reports 0.Logout
+Choice: 0
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 0
+
+########## 2a. Library: student 101 looks at the catalog, searches a title (any case) and requests book 1 ##########
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 2
+Your student ID: 101
+Welcome, Asha Rao.
+
+=== STUDENT ===
+1.My information 2.Library 3.Complaints 0.Logout
+Choice: 2
+
+-- Library --
+1.Catalog 2.Search by ID 3.Search by title 4.Request book
+5.Reserve book (all copies issued) 6.Accept offered copy
+7.Cancel my request/reservation 8.My loans, requests and reservations 0.Back
+Choice: 1
+2        C Programming                  Kernighan            total 2   available 2
+1        Data Structures                Tanenbaum            total 1   available 1
+
+-- Library --
+1.Catalog 2.Search by ID 3.Search by title 4.Request book
+5.Reserve book (all copies issued) 6.Accept offered copy
+7.Cancel my request/reservation 8.My loans, requests and reservations 0.Back
+Choice: 3
+Title or part of title: data
+1        Data Structures                Tanenbaum            total 1   available 1
+
+-- Library --
+1.Catalog 2.Search by ID 3.Search by title 4.Request book
+5.Reserve book (all copies issued) 6.Accept offered copy
+7.Cancel my request/reservation 8.My loans, requests and reservations 0.Back
+Choice: 4
+Book ID: 1
+Request submitted. The administrator will process it.
+
+-- Library --
+1.Catalog 2.Search by ID 3.Search by title 4.Request book
+5.Reserve book (all copies issued) 6.Accept offered copy
+7.Cancel my request/reservation 8.My loans, requests and reservations 0.Back
+Choice: 8
+Borrowed books:
+  none
+Pending requests (waiting for the administrator):
+  Book 1 (Data Structures)
+Reservations:
+  none
+
+-- Library --
+1.Catalog 2.Search by ID 3.Search by title 4.Request book
+5.Reserve book (all copies issued) 6.Accept offered copy
+7.Cancel my request/reservation 8.My loans, requests and reservations 0.Back
+Choice: 0
+
+=== STUDENT ===
+1.My information 2.Library 3.Complaints 0.Logout
+Choice: 0
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 0
+
+########## 2b. Library: student 102 also requests the only copy of book 1 ##########
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 2
+Your student ID: 102
+Welcome, Ravi Kumar.
+
+=== STUDENT ===
+1.My information 2.Library 3.Complaints 0.Logout
+Choice: 2
+
+-- Library --
+1.Catalog 2.Search by ID 3.Search by title 4.Request book
+5.Reserve book (all copies issued) 6.Accept offered copy
+7.Cancel my request/reservation 8.My loans, requests and reservations 0.Back
+Choice: 4
+Book ID: 1
+Request submitted. The administrator will process it.
+
+-- Library --
+1.Catalog 2.Search by ID 3.Search by title 4.Request book
+5.Reserve book (all copies issued) 6.Accept offered copy
+7.Cancel my request/reservation 8.My loans, requests and reservations 0.Back
+Choice: 0
+
+=== STUDENT ===
+1.My information 2.Library 3.Complaints 0.Logout
+Choice: 0
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 0
+
+########## 2c. Administrator processes requests in order: 101 is issued the copy, 102 goes to the waiting list ##########
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 1
+Admin password: admin123
+
+=== ADMINISTRATOR ===
+1.Students 2.Library 3.Complaints 4.Reports 0.Logout
+Choice: 2
+
+-- Library (administrator) --
+1.Catalog 2.Search by ID 3.Search by title 4.Add book 5.Update book 6.Remove book
+7.Process next request 8.Pending requests 9.Return book 10.Waiting list of a book
+11.Issue offered copy 12.Cancel request/reservation 13.Issued books 0.Back
+Choice: 8
+1) Book 1 (Data Structures) requested by student 101 Asha Rao
+2) Book 1 (Data Structures) requested by student 102 Ravi Kumar
+
+-- Library (administrator) --
+1.Catalog 2.Search by ID 3.Search by title 4.Add book 5.Update book 6.Remove book
+7.Process next request 8.Pending requests 9.Return book 10.Waiting list of a book
+11.Issue offered copy 12.Cancel request/reservation 13.Issued books 0.Back
+Choice: 7
+Book 1 (Data Structures) issued to student 101.
+
+-- Library (administrator) --
+1.Catalog 2.Search by ID 3.Search by title 4.Add book 5.Update book 6.Remove book
+7.Process next request 8.Pending requests 9.Return book 10.Waiting list of a book
+11.Issue offered copy 12.Cancel request/reservation 13.Issued books 0.Back
+Choice: 7
+No copy is free any more. Student 102 moved to the waiting list at position 1.
+
+-- Library (administrator) --
+1.Catalog 2.Search by ID 3.Search by title 4.Add book 5.Update book 6.Remove book
+7.Process next request 8.Pending requests 9.Return book 10.Waiting list of a book
+11.Issue offered copy 12.Cancel request/reservation 13.Issued books 0.Back
+Choice: 10
+Book ID: 1
+Book 1 (Data Structures):
+  1) student 102 Ravi Kumar  [waiting]
+
+-- Library (administrator) --
+1.Catalog 2.Search by ID 3.Search by title 4.Add book 5.Update book 6.Remove book
+7.Process next request 8.Pending requests 9.Return book 10.Waiting list of a book
+11.Issue offered copy 12.Cancel request/reservation 13.Issued books 0.Back
+Choice: 13
+1) Book 1 (Data Structures) -> student 101 Asha Rao
+
+-- Library (administrator) --
+1.Catalog 2.Search by ID 3.Search by title 4.Add book 5.Update book 6.Remove book
+7.Process next request 8.Pending requests 9.Return book 10.Waiting list of a book
+11.Issue offered copy 12.Cancel request/reservation 13.Issued books 0.Back
+Choice: 0
+
+=== ADMINISTRATOR ===
+1.Students 2.Library 3.Complaints 4.Reports 0.Logout
+Choice: 0
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 0
+
+########## 2d. Student 103 reserves book 1 (queue position 2) ##########
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 2
+Your student ID: 103
+Welcome, Meena Iyer.
+
+=== STUDENT ===
+1.My information 2.Library 3.Complaints 0.Logout
+Choice: 2
+
+-- Library --
+1.Catalog 2.Search by ID 3.Search by title 4.Request book
+5.Reserve book (all copies issued) 6.Accept offered copy
+7.Cancel my request/reservation 8.My loans, requests and reservations 0.Back
+Choice: 5
+Book ID: 1
+All copies are issued. Added to the waiting list at position 2.
+
+-- Library --
+1.Catalog 2.Search by ID 3.Search by title 4.Request book
+5.Reserve book (all copies issued) 6.Accept offered copy
+7.Cancel my request/reservation 8.My loans, requests and reservations 0.Back
+Choice: 8
+Borrowed books:
+  none
+Pending requests (waiting for the administrator):
+  none
+Reservations:
+  Book 1 (Data Structures): position 2
+
+-- Library --
+1.Catalog 2.Search by ID 3.Search by title 4.Request book
+5.Reserve book (all copies issued) 6.Accept offered copy
+7.Cancel my request/reservation 8.My loans, requests and reservations 0.Back
+Choice: 0
+
+=== STUDENT ===
+1.My information 2.Library 3.Complaints 0.Logout
+Choice: 0
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 0
+
+########## 2e. Administrator returns the book: the copy is offered to the first waiting student (102) ##########
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 1
+Admin password: admin123
+
+=== ADMINISTRATOR ===
+1.Students 2.Library 3.Complaints 4.Reports 0.Logout
+Choice: 2
+
+-- Library (administrator) --
+1.Catalog 2.Search by ID 3.Search by title 4.Add book 5.Update book 6.Remove book
+7.Process next request 8.Pending requests 9.Return book 10.Waiting list of a book
+11.Issue offered copy 12.Cancel request/reservation 13.Issued books 0.Back
+Choice: 9
+Book ID: 1
+Student ID: 101
+Returned.
+A copy of book 1 (Data Structures) is now offered to student 102, first in the waiting list.
+
+-- Library (administrator) --
+1.Catalog 2.Search by ID 3.Search by title 4.Add book 5.Update book 6.Remove book
+7.Process next request 8.Pending requests 9.Return book 10.Waiting list of a book
+11.Issue offered copy 12.Cancel request/reservation 13.Issued books 0.Back
+Choice: 10
+Book ID: 1
+Book 1 (Data Structures):
+  1) student 102 Ravi Kumar  [copy offered, waiting to be issued]
+  2) student 103 Meena Iyer  [waiting]
+
+-- Library (administrator) --
+1.Catalog 2.Search by ID 3.Search by title 4.Add book 5.Update book 6.Remove book
+7.Process next request 8.Pending requests 9.Return book 10.Waiting list of a book
+11.Issue offered copy 12.Cancel request/reservation 13.Issued books 0.Back
+Choice: 0
+
+=== ADMINISTRATOR ===
+1.Students 2.Library 3.Complaints 4.Reports 0.Logout
+Choice: 0
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 0
+
+########## 2f. Student 103 cannot take the offer; student 102 accepts it ##########
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 2
+Your student ID: 103
+Welcome, Meena Iyer.
+
+=== STUDENT ===
+1.My information 2.Library 3.Complaints 0.Logout
+Choice: 2
+
+-- Library --
+1.Catalog 2.Search by ID 3.Search by title 4.Request book
+5.Reserve book (all copies issued) 6.Accept offered copy
+7.Cancel my request/reservation 8.My loans, requests and reservations 0.Back
+Choice: 6
+Book ID: 1
+No copy is currently offered to this student for this book.
+
+-- Library --
+1.Catalog 2.Search by ID 3.Search by title 4.Request book
+5.Reserve book (all copies issued) 6.Accept offered copy
+7.Cancel my request/reservation 8.My loans, requests and reservations 0.Back
+Choice: 0
+
+=== STUDENT ===
+1.My information 2.Library 3.Complaints 0.Logout
+Choice: 0
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 0
+
+########## 2g. Student 102 accepts the offered copy and checks their status ##########
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 2
+Your student ID: 102
+Welcome, Ravi Kumar.
+
+=== STUDENT ===
+1.My information 2.Library 3.Complaints 0.Logout
+Choice: 2
+
+-- Library --
+1.Catalog 2.Search by ID 3.Search by title 4.Request book
+5.Reserve book (all copies issued) 6.Accept offered copy
+7.Cancel my request/reservation 8.My loans, requests and reservations 0.Back
+Choice: 6
+Book ID: 1
+Book 1 (Data Structures) issued to student 102.
+
+-- Library --
+1.Catalog 2.Search by ID 3.Search by title 4.Request book
+5.Reserve book (all copies issued) 6.Accept offered copy
+7.Cancel my request/reservation 8.My loans, requests and reservations 0.Back
+Choice: 8
+Borrowed books:
+  Book 1 (Data Structures)
+Pending requests (waiting for the administrator):
+  none
+Reservations:
+  none
+
+-- Library --
+1.Catalog 2.Search by ID 3.Search by title 4.Request book
+5.Reserve book (all copies issued) 6.Accept offered copy
+7.Cancel my request/reservation 8.My loans, requests and reservations 0.Back
+Choice: 0
+
+=== STUDENT ===
+1.My information 2.Library 3.Complaints 0.Logout
+Choice: 0
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 0
+
+########## 3a. Complaints: students submit, with category and priority ##########
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 2
+Your student ID: 101
+Welcome, Asha Rao.
+
+=== STUDENT ===
+1.My information 2.Library 3.Complaints 0.Logout
+Choice: 3
+
+-- Complaints --
+1.Submit a complaint 2.My complaints and their status 0.Back
+Choice: 1
+Category: 1=Classroom, 2=Electrical equipment, 3=Water supply, 4=Laboratory, 5=Library, 6=Other
+Category: 1
+Describe the problem: Fan not working in room 204
+Priority 1=Critical 2=High 3=Medium 4=Low: 3
+Submitted as #1.
+
+-- Complaints --
+1.Submit a complaint 2.My complaints and their status 0.Back
+Choice: 0
+
+=== STUDENT ===
+1.My information 2.Library 3.Complaints 0.Logout
+Choice: 0
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 0
+
+########## 3b. Complaints: second student ##########
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 2
+Your student ID: 102
+Welcome, Ravi Kumar.
+
+=== STUDENT ===
+1.My information 2.Library 3.Complaints 0.Logout
+Choice: 3
+
+-- Complaints --
+1.Submit a complaint 2.My complaints and their status 0.Back
+Choice: 1
+Category: 1=Classroom, 2=Electrical equipment, 3=Water supply, 4=Laboratory, 5=Library, 6=Other
+Category: 4
+Describe the problem: Lab computer is down
+Priority 1=Critical 2=High 3=Medium 4=Low: 1
+Submitted as #2.
+
+-- Complaints --
+1.Submit a complaint 2.My complaints and their status 0.Back
+Choice: 0
+
+=== STUDENT ===
+1.My information 2.Library 3.Complaints 0.Logout
+Choice: 0
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 0
+
+########## 3c. Complaints: administrator takes the next one by priority, updates status, lists all ##########
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 1
+Admin password: admin123
+
+=== ADMINISTRATOR ===
+1.Students 2.Library 3.Complaints 4.Reports 0.Logout
+Choice: 3
+
+-- Complaints (administrator) --
+1.Pending (by priority) 2.Take next for action 3.Change status
+4.Change priority 5.All complaints 0.Back
+Choice: 1
+#2    student 102         Critical  Pending      Laboratory           Lab computer is down
+#1    student 101         Medium    Pending      Classroom            Fan not working in room 204
+
+-- Complaints (administrator) --
+1.Pending (by priority) 2.Take next for action 3.Change status
+4.Change priority 5.All complaints 0.Back
+Choice: 2
+Now in progress: #2    student 102         Critical  In progress  Laboratory           Lab computer is down
+
+-- Complaints (administrator) --
+1.Pending (by priority) 2.Take next for action 3.Change status
+4.Change priority 5.All complaints 0.Back
+Choice: 3
+Complaint ID: 2
+0=Pending 1=In progress 2=Resolved: 2
+Updated.
+
+-- Complaints (administrator) --
+1.Pending (by priority) 2.Take next for action 3.Change status
+4.Change priority 5.All complaints 0.Back
+Choice: 5
+#2    student 102         Critical  Resolved     Laboratory           Lab computer is down
+#1    student 101         Medium    Pending      Classroom            Fan not working in room 204
+
+-- Complaints (administrator) --
+1.Pending (by priority) 2.Take next for action 3.Change status
+4.Change priority 5.All complaints 0.Back
+Choice: 0
+
+=== ADMINISTRATOR ===
+1.Students 2.Library 3.Complaints 4.Reports 0.Logout
+Choice: 0
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 0
+
+########## 3d. Complaints: a student checks their own complaint status ##########
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 2
+Your student ID: 102
+Welcome, Ravi Kumar.
+
+=== STUDENT ===
+1.My information 2.Library 3.Complaints 0.Logout
+Choice: 3
+
+-- Complaints --
+1.Submit a complaint 2.My complaints and their status 0.Back
+Choice: 2
+#2    student 102         Critical  Resolved     Laboratory           Lab computer is down
+
+-- Complaints --
+1.Submit a complaint 2.My complaints and their status 0.Back
+Choice: 0
+
+=== STUDENT ===
+1.My information 2.Library 3.Complaints 0.Logout
+Choice: 0
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 0
+
+########## 4. Reports after restarting the program (data was loaded from the files) ##########
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 1
+Admin password: admin123
+
+=== ADMINISTRATOR ===
+1.Students 2.Library 3.Complaints 4.Reports 0.Logout
+Choice: 4
+
+-- Reports --
+1.Summary 2.Students by name 3.Students by department 4.Students by CGPA
+5.Books by title 6.Available books 7.Issued books 8.Pending requests
+9.Reservation lists 10.Complaints by priority 11.Complaints by status 12.Everything 0.Back
+Choice: 12
+
+[Summary]
+Registered students 4
+Book titles 2 | copies 3 | available 2 | issued 1 | held for offers 0
+Pending requests 0 | reservations 1
+Complaints: pending 1 | in progress 0 | resolved 1
+
+[Students by name]
+ID          Name                     Department   CGPA
+101         Asha Rao                 CSE          8.70
+2102508354  Demo Student             CSE          7.50
+103         Meena Iyer               CSE          9.10
+102         Ravi Kumar               ECE          7.90
+Total: 4
+
+[Students by department]
+ID          Name                     Department   CGPA
+101         Asha Rao                 CSE          8.70
+2102508354  Demo Student             CSE          7.50
+103         Meena Iyer               CSE          9.10
+102         Ravi Kumar               ECE          7.90
+Total: 4
+
+[Students by CGPA, highest first]
+ID          Name                     Department   CGPA
+103         Meena Iyer               CSE          9.10
+101         Asha Rao                 CSE          8.70
+102         Ravi Kumar               ECE          7.90
+2102508354  Demo Student             CSE          7.50
+Total: 4
+
+[Books by title]
+2        C Programming                  Kernighan            total 2   available 2
+1        Data Structures                Tanenbaum            total 1   available 0
+
+[Available books]
+2        C Programming                  Kernighan            total 2   available 2
+
+[Issued books]
+1) Book 1 (Data Structures) -> student 102 Ravi Kumar
+
+[Pending requests]
+No pending requests.
+
+[Reservation lists]
+Book 1 (Data Structures):
+  1) student 103 Meena Iyer  [waiting]
+
+[Complaints by priority]
+#2    student 102         Critical  Resolved     Laboratory           Lab computer is down
+#1    student 101         Medium    Pending      Classroom            Fan not working in room 204
+
+[Complaints by status]
+Pending:
+#1    student 101         Medium    Pending      Classroom            Fan not working in room 204
+In progress:
+None.
+Resolved:
+#2    student 102         Critical  Resolved     Laboratory           Lab computer is down
+
+-- Reports --
+1.Summary 2.Students by name 3.Students by department 4.Students by CGPA
+5.Books by title 6.Available books 7.Issued books 8.Pending requests
+9.Reservation lists 10.Complaints by priority 11.Complaints by status 12.Everything 0.Back
+Choice: 0
+
+=== ADMINISTRATOR ===
+1.Students 2.Library 3.Complaints 4.Reports 0.Logout
+Choice: 0
+
+### CampusAssist ###
+1.Administrator 2.Student 0.Exit
+Choice: 0
