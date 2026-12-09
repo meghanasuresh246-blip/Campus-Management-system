@@ -1,0 +1,1 @@
+Menu-driven Campus Management System in C: student records, library with requests, reservations and waiting lists, and prioritised complaints. Built with hash tables, queues and linked lists. Data Structures group project.
